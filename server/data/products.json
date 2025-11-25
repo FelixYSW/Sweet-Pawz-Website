@@ -1,0 +1,152 @@
+[
+  {
+    "id": "product-1",
+    "name": "Deluxe Hamster Cage",
+    "category": "product",
+    "price": 380,
+    "image": "https://placehold.co/800x600/d4c4a8/8a6d4a?text=Hamster+Cage",
+    "description": "Spacious multi-level cage with tunnels, exercise wheel, and feeding area. Perfect for your furry friend!",
+    "inStock": true,
+    "stock": 15
+  },
+  {
+    "id": "product-2",
+    "name": "Premium Hamster Food Mix",
+    "category": "product",
+    "price": 55,
+    "image": "https://placehold.co/800x600/d4c4a8/8a6d4a?text=Hamster+Food",
+    "description": "Nutritionally balanced food mix with premium sunflower seeds, grains, and dried fruits. Hamsters love it! 2lb bag.",
+    "inStock": true,
+    "stock": 50
+  },
+  {
+    "id": "product-3",
+    "name": "Premium Sunflower Seeds",
+    "category": "product",
+    "price": 38,
+    "image": "https://placehold.co/800x600/d4c4a8/8a6d4a?text=Sunflower+Seeds",
+    "description": "100% natural, shelled sunflower seeds - your hamster's favorite treat! High in protein and healthy fats. 1lb bag.",
+    "inStock": true,
+    "stock": 60
+  },
+  {
+    "id": "product-4",
+    "name": "Silent Exercise Wheel",
+    "category": "product",
+    "price": 100,
+    "image": "https://placehold.co/800x600/d4c4a8/8a6d4a?text=Exercise+Wheel",
+    "description": "Quiet running wheel that won't disturb your sleep. Adjustable size for all hamster breeds.",
+    "inStock": true,
+    "stock": 30
+  },
+  {
+    "id": "product-5",
+    "name": "Natural Wooden Hideout",
+    "category": "product",
+    "price": 80,
+    "image": "https://placehold.co/800x600/d4c4a8/8a6d4a?text=Wooden+Hideout",
+    "description": "Cozy wooden house for your hamster to sleep and hide. Made from safe, untreated wood.",
+    "inStock": true,
+    "stock": 25
+  },
+  {
+    "id": "product-6",
+    "name": "Hamster Water Bottle",
+    "category": "product",
+    "price": 38,
+    "image": "https://placehold.co/800x600/d4c4a8/8a6d4a?text=Water+Bottle",
+    "description": "Leak-proof water bottle with stainless steel sipper tube. 8oz capacity.",
+    "inStock": true,
+    "stock": 40
+  },
+  {
+    "id": "product-7",
+    "name": "Soft Bedding Material",
+    "category": "product",
+    "price": 65,
+    "image": "https://placehold.co/800x600/d4c4a8/8a6d4a?text=Bedding",
+    "description": "Ultra-soft paper-based bedding. Absorbent, dust-free, and safe for your hamster. 2.5 cubic feet.",
+    "inStock": true,
+    "stock": 35
+  },
+  {
+    "id": "product-8",
+    "name": "Hamster Play Tunnel Set",
+    "category": "product",
+    "price": 85,
+    "image": "https://placehold.co/800x600/d4c4a8/8a6d4a?text=Tunnel+Set",
+    "description": "Fun tunnel system with multiple connections. Keeps your hamster entertained for hours!",
+    "inStock": true,
+    "stock": 20
+  },
+  {
+    "id": "product-9",
+    "name": "Chew Toys Variety Pack",
+    "category": "product",
+    "price": 50,
+    "image": "https://placehold.co/800x600/d4c4a8/8a6d4a?text=Chew+Toys",
+    "description": "Set of 6 natural wood chew toys. Helps maintain healthy teeth and prevents boredom.",
+    "inStock": true,
+    "stock": 28
+  },
+  {
+    "id": "product-10",
+    "name": "Hamster Treats - Fruit Mix",
+    "category": "product",
+    "price": 30,
+    "image": "https://placehold.co/800x600/d4c4a8/8a6d4a?text=Hamster+Treats",
+    "description": "Delicious dried fruit treats. Made with real fruits, no artificial preservatives.",
+    "inStock": true,
+    "stock": 45
+  },
+  {
+    "id": "product-11",
+    "name": "Hamster Carrier",
+    "category": "product",
+    "price": 72,
+    "image": "https://placehold.co/800x600/d4c4a8/8a6d4a?text=Pet+Carrier",
+    "description": "Safe and secure travel carrier. Perfect for vet visits or short trips. Ventilated and escape-proof.",
+    "inStock": true,
+    "stock": 18
+  },
+  {
+    "id": "product-12",
+    "name": "Hamster Sand Bath",
+    "category": "product",
+    "price": 45,
+    "image": "https://placehold.co/800x600/d4c4a8/8a6d4a?text=Sand+Bath",
+    "description": "Natural sand bath for hamsters to keep their fur clean and healthy. Includes sand and bath container.",
+    "inStock": true,
+    "stock": 22
+  },
+  {
+    "id": "product-13",
+    "name": "Hamster Food Bowl Set",
+    "category": "product",
+    "price": 35,
+    "image": "https://placehold.co/800x600/d4c4a8/8a6d4a?text=Food+Bowl",
+    "description": "Set of 2 ceramic food bowls. Heavy enough to prevent tipping, easy to clean.",
+    "inStock": true,
+    "stock": 32
+  },
+  {
+    "id": "product-14",
+    "name": "Hamster Ladder & Bridge Set",
+    "category": "product",
+    "price": 55,
+    "image": "https://placehold.co/800x600/d4c4a8/8a6d4a?text=Ladder+Bridge",
+    "description": "Wooden ladder and bridge set for multi-level cages. Encourages exercise and exploration.",
+    "inStock": true,
+    "stock": 26
+  },
+  {
+    "id": "product-15",
+    "name": "Hamster Hay & Grass Mix",
+    "category": "product",
+    "price": 42,
+    "image": "https://placehold.co/800x600/d4c4a8/8a6d4a?text=Hay+Grass",
+    "description": "Premium hay and grass mix for nesting and chewing. High quality, dust-free. 1lb bag.",
+    "inStock": true,
+    "stock": 38
+  }
+]

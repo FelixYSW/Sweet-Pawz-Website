@@ -1,0 +1,34 @@
+{
+  "orders": [
+    {
+      "id": "ORD-1000",
+      "customerName": "TEST",
+      "email": "test@gmail.com",
+      "phone": "0123456789",
+      "address": "TEST",
+      "city": "TEST",
+      "state": "Kuala Lumpur",
+      "zipCode": "TEST",
+      "deliveryMethod": "appointment",
+      "items": [
+        {
+          "productId": "hamster-8",
+          "quantity": 1,
+          "price": 125
+        },
+        {
+          "productId": "hamster-17",
+          "quantity": 1,
+          "price": 102
+        }
+      ],
+      "total": 45.400000000000006,
+      "bookingFee": 45.400000000000006,
+      "postageFee": 0,
+      "orderType": "hamster_booking",
+      "status": "pending collection",
+      "createdAt": "2025-11-25T09:43:58.304Z"
+    }
+  ],
+  "orderIdCounter": 1001
+}

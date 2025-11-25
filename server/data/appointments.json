@@ -1,0 +1,29 @@
+{
+  "appointments": [
+    {
+      "id": "APT-100",
+      "customerName": "test",
+      "email": "test@gmail.com",
+      "phone": "test",
+      "preferredDate": "2025-11-26",
+      "preferredTime": "19:16",
+      "purpose": "shop_visit",
+      "notes": "",
+      "status": "rejected",
+      "createdAt": "2025-11-25T09:14:40.578Z"
+    },
+    {
+      "id": "APT-101",
+      "customerName": "test",
+      "email": "test@gmail.com",
+      "phone": "dwefsrd",
+      "preferredDate": "2025-11-28",
+      "preferredTime": "23:22",
+      "purpose": "consultation",
+      "notes": "",
+      "status": "approved",
+      "createdAt": "2025-11-25T09:17:35.027Z"
+    }
+  ],
+  "appointmentIdCounter": 102
+}

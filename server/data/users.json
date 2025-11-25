@@ -1,0 +1,23 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "customer",
+      "password": "12345678",
+      "role": "customer",
+      "name": "Customer User",
+      "email": "customer@example.com",
+      "createdAt": "2025-11-25T07:39:30.860Z"
+    },
+    {
+      "id": 2,
+      "username": "admin",
+      "password": "12345678",
+      "role": "admin",
+      "name": "Felix Yap",
+      "email": "admin@example.com",
+      "createdAt": "2025-11-25T07:39:30.861Z"
+    }
+  ],
+  "userIdCounter": 3
+}
